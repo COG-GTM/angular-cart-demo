@@ -96,8 +96,7 @@
     "time-grunt": "^1.2.1"
   },
   "engines": {
-    "node": "^4.2.3",
-    "npm": "^2.14.7"
+    "node": "^4.2.3"
   },
   "scripts": {
     "start": "node server",
